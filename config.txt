@@ -1,0 +1,4 @@
+
+
+# Paste your bot's token into the first line of this file #
+# Paste your chatID into the second line of this file #
